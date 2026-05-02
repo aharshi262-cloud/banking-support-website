@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBank | Your Trusted Financial Partner</title>
+    <meta name="description"
+        content="SmartBank provides secure and modern banking solutions including savings, loans, and online banking.">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Dark Mode Toggle -->
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <img src="logo.png" alt="SmartBank Logo">
+                <span>Smart<span>Bank</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#login" class="btn-login">Login</a></li>
+            </ul>
+            <div class="menu-icon" id="menuIcon">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Banking Made <span>Smarter</span></h1>
+                    <p>Experience the next generation of digital banking. Secure, fast, and tailored just for you.</p>
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn btn-primary">Open Account</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="hero.png" alt="SmartBank Digital Finance">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About SmartBank</h2>
+                    <p>Building the future of finance with integrity and innovation.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Who We Are</h3>
+                        <p>SmartBank is a leading financial institution dedicated to providing innovative banking
+                            solutions to individuals and businesses. With a focus on technology and customer
+                            satisfaction, we aim to make banking accessible to everyone, everywhere.</p>
+                    </div>
+                    <div class="mission-vision">
+                        <div class="mv-card">
+                            <i class="fas fa-bullseye"></i>
+                            <h4>Our Mission</h4>
+                            <p>To empower our customers with secure, innovative, and user-friendly financial services
+                                that simplify their lives.</p>
+                        </div>
+                        <div class="mv-card">
+                            <i class="fas fa-eye"></i>
+                            <h4>Our Vision</h4>
+                            <p>To be the world's most trusted digital bank, driving financial inclusion through
+                                cutting-edge technology.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Services</h2>
+                    <p>Comprehensive financial solutions for all your needs.</p>
+                </div>
+                <div class="services-grid">
+                    <!-- Savings Card -->
+                    <div class="service-card" data-service="savings">
+                        <div class="card-image">
+                            <img src="savings.png" alt="Savings Account">
+                        </div>
+                        <div class="card-content">
+                            <i class="fas fa-piggy-bank"></i>
+                            <h3>Savings Account</h3>
+                            <p>Maximize your savings with high interest rates and zero hidden fees.</p>
+                            <button class="btn btn-secondary btn-sm open-details">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Current Card -->
+                    <div class="service-card" data-service="current">
+                        <div class="card-image">
+                            <img src="current.png" alt="Current Account">
+                        </div>
+                        <div class="card-content">
+                            <i class="fas fa-wallet"></i>
+                            <h3>Current Account</h3>
+                            <p>Seamless daily transactions with unlimited access and global reach.</p>
+                            <button class="btn btn-secondary btn-sm open-details">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Loans Card -->
+                    <div class="service-card" data-service="loans">
+                        <div class="card-image">
+                            <div class="loan-gradient-bg">
+                                <i class="fas fa-hand-holding-usd"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <i class="fas fa-coins"></i>
+                            <h3>Loans & Credit</h3>
+                            <p>Flexible loan options with quick approvals and competitive interest rates.</p>
+                            <button class="btn btn-secondary btn-sm open-details">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Online Banking -->
+                    <div class="service-card" data-service="online">
+                        <div class="card-image">
+                            <div class="online-gradient-bg">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h3>Digital Banking</h3>
+                            <p>Control your finances anytime, anywhere with our award-winning app.</p>
+                            <button class="btn btn-secondary btn-sm open-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Login Section -->
+        <section id="login" class="login-section">
+            <div class="container">
+                <div class="login-container">
+                    <div class="login-form">
+                        <h2>Secure Login</h2>
+                        <form id="loginForm">
+                            <div class="form-group">
+                                <label for="username">Username</label>
+                                <input type="text" id="username" placeholder="Enter your username">
+                            </div>
+                            <div class="form-group">
+                                <label for="password">Password</label>
+                                <input type="password" id="password" placeholder="Enter your password">
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Login</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Contact Us</h2>
+                    <p>Have questions? Reach out to our 24/7 support team.</p>
+                </div>
+                <div class="contact-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Your Full Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Your Email Address">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo">
+                        <span>Smart<span>Bank</span></span>
+                    </div>
+                    <p>Securing your future, one transaction at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="social-icons">
+                    <h4>Follow Us</h4>
+                    <div class="icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SmartBank. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Details Modal -->
+    <div id="serviceModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalBody">
+                <!-- Content will be injected by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
